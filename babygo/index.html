@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="uz" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BabyGo - Bolalar uyingohlari uchun obuna xizmati. Bitta obuna bilan shahardagi barcha uyingohlardan foydalaning">
+    <title>BabyGo | Bolalar Uyingohlari Obuna Xizmati</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Baloo+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner">
+            <div class="bounce1"></div>
+            <div class="bounce2"></div>
+            <div class="bounce3"></div>
+        </div>
+        <div class="preloader-text">BabyGo</div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="./logo.jpg" alt="BabyGo Logo" width="40" height="40" class="me-2">
+                <span class="fw-bold brand-name">BabyGo</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Bosh Sahifa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#subscription">Obuna</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#playgrounds">Uyingohlar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#benefits">Afzalliklar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">Savollar</a>
+                    </li>
+                </ul>
+                <div class="ms-lg-3 mt-3 mt-lg-0">
+                    <button class="btn btn-light rounded-pill px-4" id="loginBtn">
+                        <i class="fas fa-sign-in-alt me-1"></i> Kirish
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <li class="nav-item d-none" id="profileNavItem">
+    <a class="nav-link" href="#profile">Profil</a>
+</li>
+
+    </nav>
+
+    <!-- Hero Section with Carousel -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center py-5">
+                <div class="col-lg-6 order-lg-1 order-2 py-5" data-aos="fade-right">
+                    <h1 class="display-4 fw-bold mb-4">Bolalaringiz uchun <span class="text-primary">eng qiziqarli</span> uyingohlar</h1>
+                    <p class="lead mb-4">BabyGo obunasi bilan shahardagi 50+ uyingohdan cheksiz foydalaning. Joylashuvingizga qarab eng yaqin uyingohlarni topamiz!</p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <a href="#subscription" class="btn btn-primary btn-lg px-4 rounded-pill shadow">
+                            <i class="fas fa-crown me-2"></i>Obuna bo'lish
+                        </a>
+                        <a href="#playgrounds" class="btn btn-outline-primary btn-lg px-4 rounded-pill">
+                            <i class="fas fa-map-marked-alt me-2"></i>Uyingohlarni ko'rish
+                        </a>
+                    </div>
+                    <div class="d-flex mt-4">
+                        <div class="pe-4 border-end">
+                            <div class="fs-3 fw-bold text-primary">50+</div>
+                            <div class="text-muted">Uyingohlar</div>
+                        </div>
+                        <div class="px-4 border-end">
+                            <div class="fs-3 fw-bold text-primary">24/7</div>
+                            <div class="text-muted">Qo'llab-quvvatlash</div>
+                        </div>
+                        <div class="ps-4">
+                            <div class="fs-3 fw-bold text-primary">10K+</div>
+                            <div class="text-muted">Obunachilar</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-2 order-1 mb-4 mb-lg-0" data-aos="fade-left">
+                    <div id="playgroundCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#playgroundCarousel" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#playgroundCarousel" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#playgroundCarousel" data-bs-slide-to="2"></button>
+                            <button type="button" data-bs-target="#playgroundCarousel" data-bs-slide-to="3"></button>
+                        </div>
+                        <div class="carousel-inner rounded-4 shadow-lg">
+                            <div class="carousel-item active">
+                                <img src="https://images.unsplash.com/photo-1575425186775-b8de9a427e67?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" class="d-block w-100" alt="Bolalar uyingohi">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Qalqon Bolalar O'yin Markazi</h5>
+                                    <p>Toshkent shahri, Yunusobod tumani</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1543722530-d2c3201371e7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1472&q=80" class="d-block w-100" alt="Bolalar uyingohi">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Yosh Yulduzlar Uyingohi</h5>
+                                    <p>Toshkent shahri, Mirzo Ulug'bek tumani</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1472&q=80" class="d-block w-100" alt="Bolalar uyingohi">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Baxtli Bolalar Olami</h5>
+                                    <p>Toshkent shahri, Chilonzor tumani</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1452&q=80" class="d-block w-100" alt="Bolalar uyingohi">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Kichkina Dunyo</h5>
+                                    <p>Toshkent shahri, Shayxontohur tumani</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#playgroundCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Oldingi</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#playgroundCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Keyingi</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscription Plans -->
+    <section id="subscription" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">Obuna Rejalari</h2>
+                <p class="text-muted">O'zingizga qulay obuna rejasini tanlang</p>
+                <div class="d-flex justify-content-center">
+                    <div class="btn-group btn-group-toggle" data-toggle="buttons">
+                        <label class="btn btn-outline-primary active rounded-pill me-2">
+                            <input type="radio" name="subscription-type" id="individual" autocomplete="off" checked> Individual
+                        </label>
+                        <label class="btn btn-outline-primary rounded-pill">
+                            <input type="radio" name="subscription-type" id="family" autocomplete="off"> Oilaviy
+                        </label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row g-4 justify-content-center">
+                <!-- Weekly Plan -->
+                <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 border-0 shadow-sm hover-effect">
+                        <div class="card-header bg-success text-white text-center py-4">
+                            <h4 class="my-0 fw-normal">Haftalik</h4>
+                        </div>
+                        <div class="card-body text-center py-4">
+                            <h2 class="card-title pricing-card-title">150,000 so'm</h2>
+                            <p class="text-muted">har hafta</p>
+                            <ul class="list-unstyled mt-4 mb-4">
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>7 kunlik foydalanish</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>Cheksiz uyingohlarda o'ynash</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>Har qanday vaqtda kelish</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>Yopilishigacha qolish</li>
+                            </ul>
+                            <button type="button" class="w-100 btn btn-lg btn-outline-success mt-3 rounded-pill" onclick="selectPlan('haftalik')">Tanlash</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Monthly Plan -->
+                <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 border-0 shadow-sm hover-effect popular">
+                        <div class="card-header bg-warning text-dark text-center py-4 position-relative">
+                            <h4 class="my-0 fw-normal">Oylik</h4>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                Tovsiya etiladi
+                            </span>
+                        </div>
+                        <div class="card-body text-center py-4">
+                            <h2 class="card-title pricing-card-title">500,000 so'm</h2>
+                            <p class="text-muted">har oy</p>
+                            <ul class="list-unstyled mt-4 mb-4">
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>30 kunlik foydalanish</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>Cheksiz uyingohlarda o'ynash</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>Har qanday vaqtda kelish</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>Yopilishigacha qolish</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>1 hafta bepul</li>
+                            </ul>
+                            <button type="button" class="w-100 btn btn-lg btn-warning mt-3 rounded-pill" onclick="selectPlan('oylik')">Tanlash</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Yearly Plan -->
+                <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100 border-0 shadow-sm hover-effect">
+                        <div class="card-header bg-danger text-white text-center py-4">
+                            <h4 class="my-0 fw-normal">Yillik</h4>
+                        </div>
+                        <div class="card-body text-center py-4">
+                            <h2 class="card-title pricing-card-title">5,000,000 so'm</h2>
+                            <p class="text-muted">har yil</p>
+                            <ul class="list-unstyled mt-4 mb-4">
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>365 kunlik foydalanish</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>Cheksiz uyingohlarda o'ynash</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>Har qanday vaqtda kelish</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>Yopilishigacha qolish</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>1 oy bepul</li>
+                                <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i>Maxsus sovg'alar</li>
+                            </ul>
+                            <button type="button" class="w-100 btn btn-lg btn-outline-danger mt-3 rounded-pill" onclick="selectPlan('yillik')">Tanlash</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Playgrounds Section -->
+    <section id="playgrounds" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">Yaqin Atrofdagi Uyingohlar</h2>
+                <p class="text-muted">Joylashuvingizni tanlang yoki avtomatik aniqlashni yoqing</p>
+                
+                <div class="row justify-content-center mt-4">
+                    <div class="col-lg-8">
+                        <div class="input-group mb-3 shadow-sm">
+                            <select class="form-select form-select-lg" id="locationSelect">
+                                <option selected disabled>Joylashuvni tanlang</option>
+                                <option value="toshkent">Toshkent</option>
+                                <option value="samarqand">Samarqand</option>
+                                <option value="buxoro">Buxoro</option>
+                                <option value="andijon">Andijon</option>
+                                <option value="namangan">Namangan</option>
+                                <option value="fargona">Farg'ona</option>
+                                <option value="qarshi">Qarshi</option>
+                                <option value="jizzax">Jizzax</option>
+                            </select>
+                            <button class="btn btn-primary" type="button" id="detectLocation">
+                                <i class="fas fa-location-arrow me-1"></i> Avtomatik aniqlash
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row g-4" id="playgroundsContainer">
+                <!-- Playgrounds will be loaded here by JavaScript -->
+                <div class="col-12 text-center py-5">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Yuklanmoqda...</span>
+                    </div>
+                    <p class="mt-3">Uyingohlar yuklanmoqda...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">BabyGo Afzalliklari</h2>
+                <p class="text-muted">Nega aynan bizni tanlashingiz kerak?</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card border-0 shadow-sm h-100 hover-effect">
+                        <div class="card-body text-center p-4">
+                            <div class="bg-primary bg-opacity-10 text-primary rounded-circle p-3 d-inline-block mb-3">
+                                <i class="fas fa-infinity fa-2x"></i>
+                            </div>
+                            <h4 class="mb-3">Cheksiz Kirish</h4>
+                            <p class="text-muted">Obuna muddati davomida cheksiz sonli uyingohlarda cheksiz vaqt davomida o'ynash imkoniyati</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card border-0 shadow-sm h-100 hover-effect">
+                        <div class="card-body text-center p-4">
+                            <div class="bg-primary bg-opacity-10 text-primary rounded-circle p-3 d-inline-block mb-3">
+                                <i class="fas fa-map-marked-alt fa-2x"></i>
+                            </div>
+                            <h4 class="mb-3">Yaqin Uyingohlarni Topish</h4>
+                            <p class="text-muted">Joylashuvingizga qarab eng yaqin va qulay uyingohlarni topish imkoniyati</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card border-0 shadow-sm h-100 hover-effect">
+                        <div class="card-body text-center p-4">
+                            <div class="bg-primary bg-opacity-10 text-primary rounded-circle p-3 d-inline-block mb-3">
+                                <i class="fas fa-clock fa-2x"></i>
+                            </div>
+                            <h4 class="mb-3">Istalgan Vaqtda Kelish</h4>
+                            <p class="text-muted">Har qanday vaqtda kelishingiz va uyingoh yopilguncha qolishingiz mumkin</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">Foydalanuvchilar Fikrlari</h2>
+                <p class="opacity-75">Bizning obunachilarimiz nima deyishadi</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="testimonial-item text-center px-4">
+                                    <div class="mb-4">
+                                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" class="rounded-circle shadow" width="350" height="100" alt="Foydalanuvchi">
+                                    </div>
+                                    <p class="lead mb-4">"BabyGo xizmati orqali bolam uchun eng yaqin uyingohlarni topish juda oson bo'ldi. Endi har dam o'z uyimiz atrofidagi turli uyingohlarda o'ynay oladi!"</p>
+                                    <h5 class="mb-1">Dilfuza Rahimova</h5>
+                                    <p class="text-white-50">Toshkent</p>
+                                    <div class="text-warning">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="testimonial-item text-center px-4">
+                                    <div class="mb-4">
+                                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" class="rounded-circle shadow" width="350" height="100" alt="Foydalanuvchi">
+                                    </div>
+                                    <p class="lead mb-4">"Oilaviy obuna rejasi bilan 3 ta bolam bir vaqtning o'zida turli uyingohlarda o'ynashlari mumkin. Bu juda qulay va arzon!"</p>
+                                    <h5 class="mb-1">Shoxrux Qodirov</h5>
+                                    <p class="text-white-50">Samarqand</p>
+                                    <div class="text-warning">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="testimonial-item text-center px-4">
+                                    <div class="mb-4">
+                                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=688&q=80" class="rounded-circle shadow" width="350" height="100" alt="Foydalanuvchi">
+                                    </div>
+                                    <p class="lead mb-4">"Yillik obuna sotib olganimdan so'ng, bolam har hafta turli uyingohlarda o'ynaydi. Bu uning ijtimoiy ko'nikmalarini rivojlantirishga juda yordam berdi."</p>
+                                    <h5 class="mb-1">Oygul Toshpulatova</h5>
+                                    <p class="text-white-50">Buxoro</p>
+                                    <div class="text-warning">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Oldingi</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Keyingi</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">Ko'p Beriladigan Savollar</h2>
+                <p class="text-muted">Sizning savollaringizga javoblar</p>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion shadow-sm" id="faqAccordion">
+                        <div class="accordion-item border-0 mb-3" data-aos="fade-up">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    Obuna qanday ishlaydi?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Siz obuna bo'lgach, bizning saytimiz orqali to'lov qilasiz va sizga maxsus QR kod yuboriladi. Ushbu QR kodni istalgan uyingohda skaner qilganingizdan so'ng bolalaringiz cheksiz vaqt davomida o'ynashi mumkin bo'ladi. Har bir kirishda QR kod skaner qilinadi va tizim sizning obuna holatingizni tekshiradi.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item border-0 mb-3" data-aos="fade-up" data-aos-delay="100">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Obuna muddati qachon boshlanadi?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Obuna muddati siz birinchi marta QR kodingizni uyingohda skaner qilganingizdan boshlab hisoblanadi. To'lov qilganingizdan keyin sizga 7 kun ichida birinchi foydalanishni amalga oshirishingiz kerak. Agar 7 kun ichida foydalanmasangiz, obuna muddati avtomatik ravishda boshlanadi.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item border-0 mb-3" data-aos="fade-up" data-aos-delay="200">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Bir obuna bilan nechta bola foydalanishi mumkin?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Individual obuna bilan faqat 1 ta bola foydalanishi mumkin. Oilaviy obuna bilan esa bir oiladagi 3 tagacha bola foydalanishi mumkin. Agar sizda undan ko'p bolalar bo'lsa, qo'shimcha obuna olishingiz kerak bo'ladi. Har bir bola uchun alohida QR kod yaratiladi.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-light">
+        <div class="container py-5 text-center" data-aos="fade-up">
+            <h2 class="fw-bold mb-4">Bolalaringiz uchun eng yaxshi uyingohlarni topishga tayyormisiz?</h2>
+            <p class="lead mb-4">Hoziroq obuna bo'ling va barcha afzalliklardan foydalaning</p>
+            <a href="#subscription" class="btn btn-primary btn-lg px-5 rounded-pill shadow">
+                <i class="fas fa-crown me-2"></i>Obuna bo'lish
+            </a>
+        </div>
+    </section>
+
+
+        <!-- Profile Section -->
+<section id="profile" class="py-5" style="display: none;">
+    <div class="container py-5">
+        <div class="row">
+            <div class="col-lg-4">
+                <div class="card shadow-sm border-0 mb-4">
+                    <div class="card-body text-center">
+                        <div class="position-relative d-inline-block mb-3">
+                            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=880&q=80" 
+                                 class="rounded-circle shadow" width="150" height="150" alt="Profil rasmi">
+                            <button class="btn btn-sm btn-primary rounded-circle position-absolute bottom-0 end-0 border border-3 border-white">
+                                <i class="fas fa-camera"></i>
+                            </button>
+                        </div>
+                        <h4 class="mb-1" id="profileName">Ism Familiya</h4>
+                        <p class="text-muted mb-3">+998 90 123 45 67</p>
+                        <div class="d-flex justify-content-center gap-2 mb-3">
+                            <button class="btn btn-outline-primary btn-sm rounded-pill">
+                                <i class="fas fa-pencil-alt me-1"></i> Tahrirlash
+                            </button>
+                            <button class="btn btn-outline-danger btn-sm rounded-pill">
+                                <i class="fas fa-sign-out-alt me-1"></i> Chiqish
+                            </button>
+                        </div>
+                        <div class="d-flex justify-content-around border-top pt-3">
+                            <div class="text-center">
+                                <div class="fs-5 fw-bold text-primary" id="childrenCount">2</div>
+                                <div class="text-muted small">Bolalar</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="fs-5 fw-bold text-primary" id="subscriptionDays">28</div>
+                                <div class="text-muted small">Qolgan kunlar</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-white border-0">
+                        <h5 class="mb-0">Mening bolalarim</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="list-group list-group-flush" id="childrenList">
+                            <div class="list-group-item d-flex align-items-center border-0 px-0">
+                                <div class="flex-shrink-0">
+                                    <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                                         class="rounded-circle" width="50" height="50" alt="Bola rasmi">
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h6 class="mb-1">Ali Aliyev</h6>
+                                    <small class="text-muted">5 yosh</small>
+                                </div>
+                                <button class="btn btn-sm btn-outline-primary rounded-pill">
+                                    <i class="fas fa-qrcode"></i>
+                                </button>
+                            </div>
+                            <div class="list-group-item d-flex align-items-center border-0 px-0">
+                                <div class="flex-shrink-0">
+                                    <img src="https://images.unsplash.com/photo-1519764622345-23439dd774f7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" 
+                                         class="rounded-circle" width="50" height="50" alt="Bola rasmi">
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h6 class="mb-1">Zarina Alieva</h6>
+                                    <small class="text-muted">3 yosh</small>
+                                </div>
+                                <button class="btn btn-sm btn-outline-primary rounded-pill">
+                                    <i class="fas fa-qrcode"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline-primary w-100 mt-3 rounded-pill">
+                            <i class="fas fa-plus me-1"></i> Bola qo'shish
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-8">
+                <div class="card shadow-sm border-0 mb-4">
+                    <div class="card-header bg-white border-0 d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0">Faol obunam</h5>
+                        <button class="btn btn-sm btn-outline-primary rounded-pill">
+                            <i class="fas fa-history me-1"></i> Obuna tarixi
+                        </button>
+                    </div>
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-md-4 text-center mb-3 mb-md-0">
+                                <div class="bg-primary bg-opacity-10 text-primary rounded-circle p-4 d-inline-block">
+                                    <i class="fas fa-crown fa-3x"></i>
+                                </div>
+                            </div>
+                            <div class="col-md-8">
+                                <h4 class="mb-2">Oylik obuna</h4>
+                                <p class="text-muted mb-3">
+                                    <i class="fas fa-calendar-alt me-2"></i> 
+                                    Faollashtirilgan: <span id="subscriptionStart">12.10.2023</span> | 
+                                    Tugash: <span id="subscriptionEnd">12.11.2023</span>
+                                </p>
+                                <div class="progress mb-3" style="height: 8px;">
+                                    <div class="progress-bar bg-primary" role="progressbar" style="width: 75%;" 
+                                         aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                                <div class="d-flex justify-content-between mb-4">
+                                    <small class="text-muted">Qolgan kunlar: <span id="remainingDays">21</span></small>
+                                    <small class="text-muted">Obuna muddati: <span id="totalDays">30</span> kun</small>
+                                </div>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <button class="btn btn-primary rounded-pill px-4">
+                                        <i class="fas fa-sync-alt me-1"></i> Obunani yangilash
+                                    </button>
+                                    <button class="btn btn-outline-danger rounded-pill px-4">
+                                        <i class="fas fa-times-circle me-1"></i> Bekor qilish
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card shadow-sm border-0 mb-4">
+                    <div class="card-header bg-white border-0">
+                        <h5 class="mb-0">So'nggi tashriflar</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="list-group list-group-flush" id="visitsList">
+                            <div class="list-group-item border-0 px-0">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <h6 class="mb-0">Qalqon Bolalar O'yin Markazi</h6>
+                                    <span class="badge bg-success">Tasdiqlangan</span>
+                                </div>
+                                <div class="d-flex justify-content-between text-muted small">
+                                    <span><i class="far fa-calendar-alt me-1"></i> 05.11.2023</span>
+                                    <span><i class="far fa-clock me-1"></i> 15:30 - 17:45</span>
+                                    <span><i class="fas fa-child me-1"></i> Ali Aliyev</span>
+                                </div>
+                            </div>
+                            <div class="list-group-item border-0 px-0">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <h6 class="mb-0">Yosh Yulduzlar Uyingohi</h6>
+                                    <span class="badge bg-success">Tasdiqlangan</span>
+                                </div>
+                                <div class="d-flex justify-content-between text-muted small">
+                                    <span><i class="far fa-calendar-alt me-1"></i> 02.11.2023</span>
+                                    <span><i class="far fa-clock me-1"></i> 11:15 - 13:30</span>
+                                    <span><i class="fas fa-child me-1"></i> Zarina Alieva</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline-primary w-100 mt-3 rounded-pill">
+                            <i class="fas fa-list me-1"></i> Barcha tashriflarni ko'rish
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-white border-0">
+                        <h5 class="mb-0">Sevimli uyingohlar</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row g-3" id="favoritesList">
+                            <div class="col-md-6">
+                                <div class="d-flex align-items-center p-2 border rounded">
+                                    <img src="https://images.unsplash.com/photo-1575425186775-b8de9a427e67?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" 
+                                         class="rounded me-3" width="60" height="60" alt="Uyingoh rasmi">
+                                    <div class="flex-grow-1">
+                                        <h6 class="mb-1">Qalqon Bolalar O'yin Markazi</h6>
+                                        <small class="text-muted"><i class="fas fa-map-marker-alt me-1"></i> 1.2 km</small>
+                                    </div>
+                                    <button class="btn btn-sm btn-outline-danger">
+                                        <i class="far fa-trash-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5">
+        <div class="container pt-4">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="mb-4">
+                        <a class="navbar-brand d-flex align-items-center" href="#">
+                            <img src="assets/logo-white.png" alt="BabyGo Logo" width="40" height="40" class="me-2">
+                            <span class="fw-bold brand-name">BabyGo</span>
+                        </a>
+                    </div>
+                    <p>Bolalaringiz uchun xavfsiz va qiziqarli o'yin maydonlari. Bitta obuna bilan shahardagi barcha uyingohlardan foydalaning.</p>
+                    <div class="social-icons mt-4">
+                        <a href="#" class="text-white me-3"><i class="fab fa-telegram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="mb-4">Sahifalar</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home" class="text-white-50">Bosh Sahifa</a></li>
+                        <li class="mb-2"><a href="#subscription" class="text-white-50">Obuna</a></li>
+                        <li class="mb-2"><a href="#playgrounds" class="text-white-50">Uyingohlar</a></li>
+                        <li class="mb-2"><a href="#benefits" class="text-white-50">Afzalliklar</a></li>
+                        <li class="mb-2"><a href="#faq" class="text-white-50">Savollar</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="mb-4">Bog'lanish</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-phone me-2"></i> +998 90 123 45 67</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i> info@babygo.uz</li>
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> Toshkent shahri, Yunusobod tumani</li>
+                        <li class="mb-2"><i class="fas fa-clock me-2"></i> Dushanba-Yakshanba: 08:00 - 22:00</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="mb-4">Yangiliklar</h5>
+                    <p class="text-white-50">Yangi uyingohlar va aksiyalar haqida xabardor bo'lish uchun obuna bo'ling.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Email manzilingiz">
+                        <button class="btn btn-primary" type="button">Obuna bo'lish</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2023 BabyGo. Barcha huquqlar himoyalangan.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#" class="text-white-50 me-3">Foydalanish shartlari</a>
+                    <a href="#" class="text-white-50">Maxfiylik siyosati</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="btn btn-primary btn-lg back-to-top rounded-circle shadow" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Payment Modal -->
+    <div class="modal fade" id="paymentModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="paymentModalTitle">Obuna To'lovi</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="paymentForm">
+                        <div class="mb-4 text-center">
+                            <img src="assets/payment-methods.png" alt="To'lov usullari" class="img-fluid" style="max-height: 40px;">
+                        </div>
+                        <div class="mb-3">
+                            <label for="cardNumber" class="form-label">Karta raqami</label>
+                            <div class="input-group">
+                                <input type="text" class="form-control" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+                                <span class="input-group-text"><i class="fab fa-cc-visa"></i> <i class="fab fa-cc-mastercard ms-2"></i></span>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="expiryDate" class="form-label">Amal qilish muddati</label>
+                                <input type="text" class="form-control" id="expiryDate" placeholder="MM/YY" maxlength="5">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="cvv" class="form-label">CVV</label>
+                                <div class="input-group">
+                                    <input type="password" class="form-control" id="cvv" placeholder="123" maxlength="3">
+                                    <span class="input-group-text" id="cvvHelp"><i class="fas fa-question-circle"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="cardName" class="form-label">Karta egasining ismi</label>
+                            <input type="text" class="form-control" id="cardName" placeholder="John Doe">
+                        </div>
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="checkbox" id="saveCard">
+                            <label class="form-check-label" for="saveCard">Karta ma'lumotlarini saqlash</label>
+                        </div>
+                        <div class="d-grid">
+                            <button class="btn btn-primary py-3 rounded-pill" id="confirmPayment">
+                                <span id="paymentText">To'lov qilish</span>
+                                <span id="paymentSpinner" class="spinner-border spinner-border-sm d-none" role="status"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <div id="paymentSuccess" class="text-center py-4" style="display: none;">
+                        <i class="fas fa-check-circle text-success fa-5x mb-3"></i>
+                        <h4 class="mb-3">To'lov muvaffaqiyatli amalga oshirildi!</h4>
+                        <p class="mb-4">Obunangiz faollashtirildi. QR kodingiz profilingizga yuborildi va ilovangizda ko'rinadi.</p>
+                        <button class="btn btn-success px-4 rounded-pill" data-bs-dismiss="modal">
+                            <i class="fas fa-check me-1"></i> Tushunarli
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Kirish</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="loginForm">
+                        <div class="mb-3">
+                            <label for="loginPhone" class="form-label">Telefon raqam</label>
+                            <div class="input-group">
+                                <span class="input-group-text">+998</span>
+                                <input type="tel" class="form-control" id="loginPhone" placeholder="90 123 45 67">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="loginPassword" class="form-label">Parol</label>
+                            <div class="input-group">
+                                <input type="password" class="form-control" id="loginPassword">
+                                <button class="btn btn-outline-secondary toggle-password" type="button">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="rememberMe">
+                            <label class="form-check-label" for="rememberMe">Eslab qolish</label>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary py-3 rounded-pill">
+                                <span id="loginText">Kirish</span>
+                                <span id="loginSpinner" class="spinner-border spinner-border-sm d-none" role="status"></span>
+                            </button>
+                        </div>
+                    </form>
+                    <div class="text-center mt-3">
+                        <p class="mb-1">Akkountingiz yo'qmi? <a href="#" class="text-primary" id="showRegister">Ro'yxatdan o'tish</a></p>
+                        <a href="#" class="text-muted">Parolni unutdingizmi?</a>
+                    </div>
+                    <div class="d-flex align-items-center my-4">
+                        <hr class="flex-grow-1">
+                        <span class="mx-3 text-muted">yoki</span>
+                        <hr class="flex-grow-1">
+                    </div>
+                    <div class="d-grid gap-2">
+                        <button class="btn btn-outline-primary rounded-pill">
+                            <i class="fab fa-google me-2"></i> Google bilan kirish
+                        </button>
+                        <button class="btn btn-outline-primary rounded-pill">
+                            <i class="fab fa-apple me-2"></i> Apple bilan kirish
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Ro'yxatdan o'tish</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="registerForm">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="registerFirstName" class="form-label">Ism</label>
+                                <input type="text" class="form-control" id="registerFirstName" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="registerLastName" class="form-label">Familiya</label>
+                                <input type="text" class="form-control" id="registerLastName" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerPhone" class="form-label">Telefon raqam</label>
+                            <div class="input-group">
+                                <span class="input-group-text">+998</span>
+                                <input type="tel" class="form-control" id="registerPhone" placeholder="90 123 45 67" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerEmail" class="form-label">Email manzil</label>
+                            <input type="email" class="form-control" id="registerEmail">
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerPassword" class="form-label">Parol</label>
+                            <div class="input-group">
+                                <input type="password" class="form-control" id="registerPassword" required>
+                                <button class="btn btn-outline-secondary toggle-password" type="button">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                            <div class="form-text">Kamida 8 ta belgi, bitta katta harf va raqam</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerConfirmPassword" class="form-label">Parolni tasdiqlash</label>
+                            <input type="password" class="form-control" id="registerConfirmPassword" required>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="agreeTerms" required>
+                            <label class="form-check-label" for="agreeTerms">
+                                <a href="#" class="text-primary">Foydalanish shartlari</a> va 
+                                <a href="#" class="text-primary">maxfiylik siyosati</a> bilan tanishdim va roziman
+                            </label>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary py-3 rounded-pill">
+                                <span id="registerText">Ro'yxatdan o'tish</span>
+                                <span id="registerSpinner" class="spinner-border spinner-border-sm d-none" role="status"></span>
+                            </button>
+                        </div>
+                    </form>
+                    <div class="text-center mt-3">
+                        <p>Akkountingiz bormi? <a href="#" class="text-primary" id="showLogin">Kirish</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="./main.js"></script>
+</body>
+</html>
